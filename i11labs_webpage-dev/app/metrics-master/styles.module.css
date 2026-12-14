@@ -1,0 +1,1213 @@
+/* HERO SECTION */
+.heroSection {
+  background: 
+    linear-gradient(to bottom, rgb(255, 255, 255) 0%, rgba(141, 126, 126, 0) 40%),
+    url("/images/home/metricsmasterbanner.png") no-repeat center center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  padding-top: 35vh;
+  justify-content: flex-start;
+  padding-left: 8%;
+  color: #f0f4f7;
+  position: relative;
+}
+
+.heroTitle {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -1px;
+}
+
+/* CONTENT SECTION */
+.contentSection {
+  padding: 120px 0;
+  background-color: #F7173505;
+}
+
+.innerContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* LEFT BLOCK */
+.leftBlock {
+  display: flex;
+  align-items: flex-start;
+  gap: 28px;
+}
+
+.redLine {
+  width: 4px;
+  height: 80px;
+  background-color: #e63946;
+}
+
+.title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  font-size: 1.5rem;
+  font-weight: 500;
+  background: linear-gradient(90deg, #132349, #3C83F6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* RIGHT SIDE */
+.description {
+  font-size: 1.2rem;
+  color: #555;
+  line-height: 1.6;
+  max-width: 600px;
+}
+
+/* PLATFORM SECTION */
+.platformSection {
+  margin-top: 25px;
+  padding: 80px 0;
+  background-color: #11111105;
+}
+
+.tag {
+  font-size: 0.75rem;
+  letter-spacing: 1.5px;
+  color: #e63946;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.platformTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #1a1a1a;
+}
+
+.list {
+  padding-left: 18px;
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.boldText {
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+/* CARD */
+.card {
+  background: #ffffff;
+  border: 1px solid #111111B2;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transform: translateY(-4px);
+}
+
+.icon {
+  color: #e63946;
+  margin-bottom: 12px;
+  stroke-width: 2px;
+  width: 24px;
+  height: 24px;
+}
+
+.card h4 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.card p {
+  font-size: 0.80rem;
+  color: #777;
+}
+
+/* ARCH SECTION */
+.archSection {
+  padding: 80px 0;
+  background: #FFFFFF;
+  text-align: center;
+}
+
+.innerContainerArch {
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.archTag {
+  font-size: 0.75rem;
+  color: #e63946;
+  font-weight: 600;
+  letter-spacing: 1.6px;
+  margin-bottom: 8px;
+}
+
+.archTitle {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 50px;
+}
+
+/* LAYER BOX */
+.layer {
+  border-radius: 16px;
+  padding: 28px 32px;
+  margin-bottom: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+/* EXACT COLORS */
+.blueLayer {
+  border: 1px solid #0950C3B2;
+  background: #F2F7FF;
+}
+
+.greenLayer {
+  border: 1px solid #34a853;
+  background: rgba(52, 168, 83, 0.08);
+}
+
+.redLayer {
+  border: 1px solid #ea4335;
+  background: rgba(234, 67, 53, 0.08);
+}
+
+/* DEFAULT PILLS */
+.pillBlue {
+  padding: 5px 16px;
+  border-radius: 999px;
+  background: #E7F0FE;
+  color: #5f6b7a;
+  font-size: 0.85rem;
+  border: 1px solid #0000004D;
+}
+
+.pillGreen {
+  padding: 5px 16px;
+  border-radius: 999px;
+  background: #E9FBF3;
+  color: #5f6b7a;
+  font-size: 0.85rem;
+  border: 1px solid #0000004D;
+}
+
+.pillRed {
+  padding: 5px 16px;
+  border-radius: 999px;
+  background: #FFEDEF;
+  color: #5f6b7a;
+  font-size: 0.85rem;
+  border: 1px solid #0000004D;
+}
+
+/* ACTIVE PILLS */
+.activePill {
+  padding: 5px 16px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  background: #E7F0FE;
+  color: #0950C3;
+  border: 1px solid #3c83f6;
+  box-shadow: 0 2px 8px rgba(60, 131, 246, 0.15);
+}
+
+.activePillGreen {
+  padding: 5px 16px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  background: #eaf7ef;
+  color: #1e8e3e;
+  border: 1px solid #34a853;
+  box-shadow: 0 2px 8px rgba(52, 168, 83, 0.15);
+}
+
+.activePillRed {
+  padding: 5px 16px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  background: #fdecea;
+  color: #d93025;
+  border: 1px solid #ea4335;
+  box-shadow: 0 2px 8px rgba(234, 67, 53, 0.15);
+}
+
+/* BOTTOM TEXT */
+.bottomText {
+  margin-top: 35px;
+  font-size: 0.95rem;
+  color: #6b7280;
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.bottomText strong {
+  color: #111827;
+  font-weight: 600;
+}
+
+/* CORE CAPABILITIES */
+.capSection {
+  padding: 80px 0;
+  background: #11111105;
+}
+
+.coreinnerContainer {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.capTitle {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: #1a1a1a;
+}
+
+/* CARD */
+.capCard {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 28px 28px 18px 28px;
+  border: 1px solid #111111B2;
+  transition: all 0.25s ease;
+  height: 100%;
+}
+
+.capCard:hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transform: translateY(-4px);
+}
+
+/* ICON BOX */
+.iconBox {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: #fdeaea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #e63946;
+  margin-bottom: 16px;
+}
+
+.cardicon {
+  color: #e63946;
+  stroke-width: 2px;
+}
+
+/* TEXT */
+.capCard h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #1a1a1a;
+}
+
+.capCard p {
+  font-size: 0.85rem;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+/* ============================================ */
+/* CHAOS TO CLARITY SECTION                     */
+/* ============================================ */
+.claritySection {
+  padding: 80px 0;
+  background: #ffffff;
+  text-align: center;
+}
+
+.clarityinnerContainer {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.clarityTitle {
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.claritySub {
+  color: #e63946;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 60px;
+}
+
+/* TIMELINE WRAPPER */
+.timelineWrapper {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  height: 650px;
+}
+
+/* CENTER LINE — starts at height 0, grows via JS on desktop */
+.verticalLine {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1px;
+  height: 0;
+  background: #111111;
+  top: 0;
+  /* No transition here — JS controls it step by step */
+}
+
+/* STEPS — desktop default: hidden, animated in by JS */
+.step {
+  position: absolute;
+  width: 40%;
+  text-align: left;
+}
+
+.left {
+  left: 0;
+  top: 50px;
+}
+
+.right {
+  right: 0;
+  top: 250px;
+  text-align: right;
+}
+
+.right ul {
+  padding-left: 0;
+  list-style-position: inside;
+}
+
+.leftBottom {
+  left: 0;
+  top: 460px;
+}
+
+/* STEP NUMBER */
+.stepNumber {
+  color: #e63946;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+/* TEXT */
+.step h4 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.step ul {
+  padding-left: 18px;
+}
+
+.step li {
+  font-size: 0.85rem;
+  color: #4b5563;
+  margin-bottom: 6px;
+}
+
+.step li::marker {
+  color: #e63946;
+}
+
+/* CENTER CIRCLES — desktop default: hidden, animated in by JS */
+.circle {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #FFF1F3;
+  border: 1px solid #000000B2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* COMPARISON SECTION */
+.compareSection {
+  padding: 80px 0;
+  background: #FFFFFF;
+  text-align: center;
+}
+
+.comparisoninnerContainer {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.compareTag {
+  font-size: 0.75rem;
+  color: #e63946;
+  font-weight: 600;
+  letter-spacing: 1.6px;
+  margin-bottom: 8px;
+}
+
+.compareTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+/* TABLE */
+.tableWrapper {
+  overflow-x: auto;
+  border: 2px solid #1111114D;
+  border-radius: 12px;
+}
+
+.compareTable {
+  width: 100%;
+  border: 1px solid #1111114D;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: left;
+}
+
+/* HEAD */
+.compareTable th {
+  text-align: center;
+  font-size: 0.9rem;
+  padding: 14px;
+  color: #111111B2;
+  font-weight: 600;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Align ONLY "Feature" column to left */
+.compareTable th:first-child,
+.compareTable td:first-child {
+  text-align: left;
+}
+
+/* BODY */
+.compareTable td {
+  padding: 14px;
+  font-size: 0.9rem;
+  color: #1D212BE5;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* CENTER ICONS */
+.compareTable td:not(:first-child) {
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+/* HIGHLIGHT COLUMN */
+.highlightCol {
+  background: #F2FFF9;
+  color: #20AC6B;
+  font-weight: 600;
+}
+
+/* ROUND CORNERS FIX */
+.compareTable tr:last-child td {
+  border-bottom: none;
+}
+
+/* HEADER HIGHLIGHT */
+.compareTable th.highlightCol {
+  color: #1e8e3e;
+}
+
+/* ICONS */
+.checkIcon {
+  color: #16a34a;
+  stroke-width: 2px;
+  width: 18px;
+  height: 18px;
+}
+
+.crossIcon {
+  color: #111111;
+  stroke-width: 2px;
+  width: 18px;
+  height: 18px;
+}
+
+/* TIMELINE SECTION */
+.timelineSection {
+  padding: 80px 0;
+  background: #11111105;
+  text-align: center;
+}
+
+.timelineinnerContainer {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.timelineTag {
+  font-size: 0.75rem;
+  color: #e63946;
+  font-weight: 600;
+  letter-spacing: 1.6px;
+  margin-bottom: 8px;
+}
+
+.timelineTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+/* CARD */
+.timelineCard {
+  background: #ffffff;
+  border: 1px solid #F7173580;
+  border-radius: 14px;
+  padding: 20px 28px 18px 28px;
+  text-align: left;
+  height: 100%;
+  transition: all 0.25s ease;
+}
+
+.timelineCard:hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transform: translateY(-4px);
+}
+
+/* HEADER */
+.phaseHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+/* PHASE TEXT */
+.phase {
+  font-size: 0.75rem;
+  color: #e63946;
+  font-weight: 700;
+  margin: 0;
+}
+
+.duration {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+/* TITLE */
+.timelineCard h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* LIST */
+.timelineCard ul {
+  padding-left: 18px;
+  margin: 0;
+}
+
+.timelineCard li {
+  font-size: 0.85rem;
+  color: #4b5563;
+  margin-bottom: 6px;
+  line-height: 1.2;
+}
+
+/* RED BULLETS */
+.timelineCard li::marker {
+  color: #e63946;
+}
+
+/* CTA SECTION */
+.ctaSection {
+  padding: 80px 0;
+  background: #ffffff;
+  text-align: center;
+}
+
+/* TITLE */
+.ctaTitle {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 16px;
+}
+
+/* SUBTITLE */
+.ctaSubtitle {
+  font-size: 0.95rem;
+  color: #6b7280;
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+  line-height: 1.7;
+}
+
+/* BUTTON */
+.ctaButton {
+  background: none;
+  border: none;
+  font-size: 0.75rem;
+  letter-spacing: 1.5px;
+  font-weight: 600;
+  color: #1f2937;
+  /* cursor: pointer; */
+  position: relative;
+  padding-bottom: 6px;
+}
+
+/* RED UNDERLINE */
+.ctaButton::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0;
+  width: 140px;
+  height: 2px;
+  background: #e63946;
+}
+
+/* HOVER EFFECT */
+.ctaButton:hover::after {
+  width: 140px;
+  transition: 0.3s ease;
+}
+
+/* ============================================ */
+/* RESPONSIVE DESIGN - TABLET & MOBILE          */
+/* ============================================ */
+
+/* TABLET (max-width: 992px) */
+@media (max-width: 992px) {
+  /* Hero Section */
+  .heroSection {
+    height: 60vh;
+    padding-top: 25vh;
+    padding-left: 5%;
+  }
+  
+  .heroTitle {
+    font-size: 3rem;
+  }
+  
+  /* Content Section */
+  .contentSection {
+    padding: 80px 0;
+  }
+  
+  .leftBlock {
+    gap: 20px;
+  }
+  
+  .title {
+    font-size: 1.5rem;
+  }
+  
+  .subtitle {
+    font-size: 1.2rem;
+  }
+  
+  .description {
+    font-size: 1rem;
+    margin-top: 20px;
+  }
+  
+  /* Platform Section */
+  .platformSection {
+    padding: 70px 0;
+  }
+  
+  .platformTitle {
+    font-size: 1.8rem;
+  }
+  
+  /* Architecture Section */
+  .archSection {
+    padding: 80px 0;
+  }
+  
+  .archTitle {
+    font-size: 1.8rem;
+    margin-bottom: 35px;
+  }
+  
+  .layer {
+    padding: 20px 24px;
+    gap: 10px;
+  }
+  
+  .pillBlue, .pillGreen, .pillRed,
+  .activePill, .activePillGreen, .activePillRed {
+    padding: 4px 12px;
+    font-size: 0.75rem;
+  }
+  
+  .bottomText {
+    gap: 20px;
+    font-size: 0.85rem;
+  }
+  
+  /* Core Capabilities */
+  .capSection {
+    padding: 80px 0;
+  }
+  
+  .capTitle {
+    font-size: 1.8rem;
+    margin-bottom: 40px;
+  }
+  
+  /* Clarity Section - Tablet: reset to static layout, no animation */
+  .claritySection {
+    padding: 80px 0;
+  }
+  
+  .clarityTitle {
+    font-size: 1.8rem;
+  }
+
+  .timelineWrapper {
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0px;
+  }
+  
+  .verticalLine {
+    display: none !important;
+  }
+
+  /* Reset all JS-applied inline styles on tablet/mobile */
+  .step {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    position: relative;
+    width: 100%;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    text-align: center;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 16px;
+    margin-bottom: 20px;
+  }
+  
+  .step.right {
+    text-align: center;
+  }
+  
+  .step.right ul {
+    list-style-position: inside;
+  }
+  
+  .step ul {
+    padding-left: 0;
+    list-style-position: inside;
+  }
+  
+  .circle {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    position: relative;
+    left: auto;
+    top: auto !important;
+    margin: 0 auto 15px auto;
+  }
+  
+  /* Comparison Section */
+  .compareSection {
+    padding: 80px 0;
+  }
+  
+  .compareTitle {
+    font-size: 1.8rem;
+  }
+  
+  .compareTable th,
+  .compareTable td {
+    padding: 10px 8px;
+    font-size: 0.8rem;
+  }
+  
+  .checkIcon, .crossIcon {
+    width: 16px;
+    height: 16px;
+  }
+  
+  /* Timeline Cards Section */
+  .timelineSection {
+    padding: 80px 0;
+  }
+  
+  .timelineTitle {
+    font-size: 1.8rem;
+  }
+  
+  /* CTA Section */
+  .ctaSection {
+    padding: 80px 0;
+  }
+  
+  .ctaTitle {
+    font-size: 1.8rem;
+  }
+}
+
+/* MOBILE (max-width: 768px) */
+@media (max-width: 768px) {
+  /* Hero Section */
+  .heroSection {
+    height: 50vh;
+    padding-top: 20vh;
+    padding-left: 20px;
+    background-position: 70% center;
+  }
+  
+  .heroTitle {
+    font-size: 2.5rem;
+  }
+  
+  /* Content Section */
+  .contentSection {
+    padding: 50px 0;
+  }
+  
+  .innerContainer {
+    padding: 0 24px;
+  }
+  
+  .leftBlock {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  
+  .redLine {
+    width: 60px;
+    height: 3px;
+  }
+  
+  .title {
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+  }
+  
+  .subtitle {
+    font-size: 1.2rem;
+  }
+  
+  .description {
+    font-size: 1.1rem;
+    margin-top: 20px;
+  }
+  
+  /* Platform Section */
+  .platformSection {
+    padding: 50px 0;
+    margin-top: 0;
+  }
+  
+  .tag {
+    font-size: 0.8rem;
+  }
+  
+  .platformTitle {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+  }
+  
+  .list {
+    font-size: 1.1rem;
+    padding-left: 16px;
+  }
+  
+  .list li {
+    margin-bottom: 8px;
+  }
+  
+  .boldText {
+    font-size: 1rem;
+  }
+  
+  .card {
+    padding: 16px;
+  }
+  
+  .card h4 {
+    font-size: 0.85rem;
+  }
+  
+  .card p {
+    font-size: 0.8rem;
+  }
+  
+  /* Architecture Section */
+  .archSection {
+    padding: 50px 0;
+  }
+  
+  .archTitle {
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+  }
+  
+  .layer {
+    padding: 16px;
+    gap: 8px;
+    justify-content: center;
+  }
+  
+  .pillBlue, .pillGreen, .pillRed,
+  .activePill, .activePillGreen, .activePillRed {
+    padding: 4px 10px;
+    font-size: 0.9rem;
+  }
+  
+  .bottomText {
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 25px;
+    font-size: 1rem;
+  }
+  
+  /* Core Capabilities */
+  .capSection {
+    padding: 50px 0;
+  }
+  
+  .coreinnerContainer {
+    padding: 0 24px;
+  }
+  
+  .capTitle {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+  }
+  
+  .capCard {
+    padding: 20px;
+  }
+  
+  .capCard h4 {
+    font-size: 1.25rem;
+  }
+  
+  .capCard p {
+    font-size: 1rem;
+  }
+  
+  .iconBox {
+    width: 32px;
+    height: 32px;
+  }
+  
+  /* Clarity Section - Mobile */
+  .claritySection {
+    padding: 50px 0;
+  }
+  
+  .clarityinnerContainer {
+    padding: 0 24px;
+  }
+  
+  .clarityTitle {
+    font-size: 1.5rem;
+  }
+  
+  .claritySub {
+    font-size: 0.85rem;
+    margin-bottom: 30px;
+  }
+  
+  .timelineWrapper {
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .verticalLine {
+    display: none !important;
+  }
+  
+  .circle {
+    display: none !important;
+  }
+  
+  .step {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    position: relative;
+    width: 100%;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    text-align: center;
+    padding: 16px;
+    background: #f9f9f9;
+    border-radius: 16px;
+    margin-bottom: 0;
+  }
+  
+  .step.right {
+    text-align: center;
+  }
+  
+  .step.right ul {
+    list-style-position: inside;
+    padding-left: 0;
+  }
+  
+  .step ul {
+    padding-left: 0;
+    list-style-position: inside;
+  }
+  
+  .stepNumber {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+  }
+  
+  .step h4 {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+  }
+  
+  .step li {
+    font-size: 1rem;
+  }
+  
+  /* Comparison Section */
+  .compareSection {
+    padding: 50px 0;
+  }
+  
+  .comparisoninnerContainer {
+    padding: 0 24px;
+  }
+  
+  .compareTitle {
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+  }
+  
+  .compareTable th,
+  .compareTable td {
+    padding: 8px 6px;
+    font-size: 1rem;
+  }
+  
+  .compareTable th:first-child,
+  .compareTable td:first-child {
+    min-width: 100px;
+  }
+  
+  .checkIcon, .crossIcon {
+    width: 14px;
+    height: 14px;
+  }
+  
+  /* Timeline Cards Section */
+  .timelineSection {
+    padding: 50px 0;
+  }
+  
+  .timelineinnerContainer {
+    padding: 0 24px;
+  }
+  
+  .timelineTitle {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+  }
+  
+  .timelineCard {
+    padding: 16px 20px;
+  }
+  
+  .phaseHeader {
+    gap: 10px;
+  }
+  
+  .phase {
+    font-size: 0.9rem;
+  }
+  
+  .duration {
+    font-size: 0.8rem;
+  }
+  
+  .timelineCard h4 {
+    font-size: 1.1rem;
+  }
+  
+  .timelineCard li {
+    font-size: 1rem;
+  }
+  
+  /* CTA Section */
+  .ctaSection {
+    padding: 50px 0;
+  }
+  
+  .ctaTitle {
+    font-size: 1.5rem;
+    padding: 0 16px;
+  }
+  
+  .ctaSubtitle {
+    font-size: 1rem;
+    padding: 0 16px;
+  }
+  
+  .ctaButton {
+    font-size: 0.8rem;
+  }
+  
+  .ctaButton::after {
+    width: 120px;
+  }
+}

@@ -1,0 +1,744 @@
+/* Staffing / Talent Solutions page
+   Typography follows the site-wide scale used on the other pages
+   (app/page.module.css, app/service-offerings/styles.module.css):
+   - hero heading      : "Bespoke-sans Light" 44px            (banner_text)
+   - section heading   : "Bespoke-sans Light" var(--heading1) (heading)
+   - eyebrow label     : "BespokeSans-Regular" 15px uppercase (miniheadbold)
+   - body paragraph    : "Erode Regular" var(--heading4)      (para)
+   - card text         : "Erode Regular" 18px                 (paragraph6)
+   - sub-heading       : var(--heading4)
+   - small text        : var(--normal-text1)
+   - buttons           : "BespokeSans-Medium" 16px            (header btn) */
+
+.page {
+  --st-red: var(--Red-color);
+  --st-ink: var(--Black-color);
+  --st-muted: #5f6b76;
+  --st-grey: var(--White-color1);
+  --st-line: #dde5ec;
+  --st-dark: #1e2329;
+  --st-dark-card: #2a3038;
+  color: var(--st-ink);
+  overflow-x: hidden;
+}
+
+/* ---------- shared ---------- */
+.section {
+  padding: 96px 0;
+}
+.bgGrey {
+  background-color: var(--st-grey);
+}
+.bgDark {
+  background-color: var(--st-dark);
+}
+
+.titleBlock {
+  border-left: 4px solid var(--st-red);
+  padding-left: 1.5rem;
+}
+.label {
+  font-family: "BespokeSans-Regular";
+  font-size: var(--normal-text1);
+  line-height: 20px;
+  letter-spacing: 0.75px;
+  text-transform: uppercase;
+  color: var(--st-red);
+  margin-bottom: 8px;
+}
+.heading {
+  font-family: "Bespoke-sans Light";
+  font-size: var(--heading1);
+  line-height: 1.35;
+  color: var(--st-ink);
+  margin: 0;
+}
+.headingLight {
+  color: var(--White-color);
+}
+.subText {
+  font-family: "Erode Regular";
+  font-size: var(--heading4);
+  line-height: 32px;
+  color: var(--st-muted);
+  margin: 20px 0 0;
+}
+.bodyText {
+  font-family: "Erode Regular";
+  font-size: var(--heading4);
+  line-height: 32px;
+  color: var(--st-muted);
+  margin-bottom: 20px;
+}
+
+/* ---------- buttons / links ---------- */
+.btnPrimary,
+.btnOutline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "BespokeSans-Medium";
+  font-size: 16px;
+  line-height: 20px;
+  height: 44px;
+  padding: 0 26px;
+  border-radius: 0;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.btnPrimary {
+  background-color: var(--st-red);
+  border: 1px solid var(--st-red);
+  color: var(--White-color);
+}
+.btnPrimary:hover {
+  background-color: #d4102b;
+  border-color: #d4102b;
+}
+.btnOutline {
+  background: linear-gradient(to right, var(--st-ink) 50%, var(--White-color) 50%);
+  background-size: 200% 100%;
+  background-position: right bottom;
+  border: 1px solid var(--st-ink);
+  color: var(--st-ink);
+}
+.btnOutline:hover {
+  background-position: left bottom;
+  color: var(--White-color);
+}
+.textLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: "BespokeSans-Medium";
+  font-size: var(--normal-text1);
+  line-height: 20px;
+  color: var(--st-ink);
+  text-decoration: none;
+  cursor: pointer;
+}
+.textLink svg {
+  color: var(--st-red);
+  transition: transform 0.25s ease;
+}
+.textLink:hover {
+  color: var(--st-red);
+}
+.textLink:hover svg {
+  transform: translateX(4px);
+}
+
+/* ---------- hero ---------- */
+.hero {
+  position: relative;
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+  padding: 160px 0 110px;
+  background-color: var(--White-color);
+}
+.heroImage {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 62%;
+  background-image: url("https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1800&q=80");
+  background-size: cover;
+  background-position: center;
+}
+.heroImage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    #ffffff 0%,
+    rgba(255, 255, 255, 0.92) 22%,
+    rgba(255, 255, 255, 0.35) 48%,
+    rgba(255, 255, 255, 0) 70%
+  );
+}
+.heroHeading {
+  font-family: "Bespoke-sans Light";
+  font-size: 44px;
+  line-height: 1.3;
+  letter-spacing: 1.6px;
+  color: var(--st-ink);
+  border-left: 4px solid var(--st-red);
+  padding-left: 1.5rem;
+  margin: 0 0 28px;
+  max-width: 600px;
+}
+.heroText {
+  font-family: "Erode Regular";
+  font-size: var(--heading4);
+  line-height: 32px;
+  color: var(--st-muted);
+  max-width: 580px;
+  margin: 0;
+}
+
+/* ---------- strip ---------- */
+.strip {
+  background-color: var(--st-grey);
+  padding: 46px 0;
+}
+.stripTitle {
+  font-family: "Bespoke-sans Light";
+  font-size: var(--heading4);
+  line-height: 29px;
+  margin: 0;
+}
+.stripList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 14px 40px;
+}
+.stripList li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "BespokeSans-Regular";
+  font-size: var(--normal-text1);
+  line-height: 20px;
+}
+.stripList li::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background-color: var(--st-red);
+  flex-shrink: 0;
+}
+
+/* ---------- cards ---------- */
+.card {
+  background-color: var(--White-color);
+  border: 1px solid var(--st-line);
+  padding: 32px 30px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(25, 30, 35, 0.08);
+}
+.cardGrey {
+  background-color: var(--st-grey);
+  border-color: transparent;
+}
+.cardIcon {
+  display: inline-flex;
+  color: var(--st-red);
+  margin-bottom: 18px;
+}
+.cardTitle {
+  font-family: "BespokeSans-Regular";
+  font-size: var(--heading4);
+  line-height: 29px;
+  margin-bottom: 12px;
+}
+.cardText {
+  font-family: "Erode Regular";
+  font-size: var(--normal-text);
+  line-height: 30px;
+  color: var(--st-muted);
+  margin: 0;
+}
+
+/* dark cards */
+.darkCard {
+  background-color: var(--st-dark-card);
+  padding: 32px 30px;
+  border: 1px solid transparent;
+  transition: border-color 0.3s ease, transform 0.3s ease;
+}
+.darkCard:hover {
+  border-color: rgba(247, 23, 53, 0.6);
+  transform: translateY(-4px);
+}
+.darkCardTitle {
+  font-family: "BespokeSans-Regular";
+  font-size: var(--heading4);
+  line-height: 29px;
+  color: var(--White-color);
+  margin-bottom: 12px;
+}
+.darkCardText {
+  font-family: "Erode Regular";
+  font-size: var(--normal-text);
+  line-height: 30px;
+  color: #aab4be;
+  margin: 0;
+}
+
+/* ---------- how we work (process timeline) ----------
+   Desktop: numbered nodes joined by a horizontal line, a card under each step.
+   ≤1199px: the same timeline turns vertical (see media queries below). */
+.steps {
+  --node: 56px;
+  --step-gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 56px 0 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--step-gap);
+}
+.step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.stepHead {
+  position: relative;
+  height: var(--node);
+  margin-bottom: 26px;
+  flex-shrink: 0;
+}
+/* connector to the next step */
+.stepHead::after {
+  content: "";
+  position: absolute;
+  top: calc(var(--node) / 2 - 1px);
+  left: var(--node);
+  right: calc(var(--step-gap) * -1);
+  height: 2px;
+  background: linear-gradient(to right, var(--st-red) 0%, #c9d5e0 55%);
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+.step:last-child .stepHead::after {
+  display: none;
+}
+.stepNode {
+  position: relative;
+  z-index: 1;
+  width: var(--node);
+  height: var(--node);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--White-color);
+  border: 1px solid var(--st-line);
+  box-shadow: 0 0 0 6px var(--White-color);
+  font-family: "Erode Regular";
+  font-size: 20px;
+  letter-spacing: 0.5px;
+  color: var(--st-red);
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.stepCard {
+  position: relative;
+  flex-grow: 1;
+  background-color: var(--st-grey);
+  border-top: 3px solid transparent;
+  padding: 28px 24px 30px;
+  transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+/* small pointer from the card up to its node */
+.stepCard::before {
+  content: "";
+  position: absolute;
+  top: -11px;
+  left: calc(var(--node) / 2 - 8px);
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 8px solid var(--st-grey);
+  transition: border-color 0.3s ease;
+}
+.stepIcon {
+  display: inline-flex;
+  color: var(--st-red);
+  margin-bottom: 16px;
+}
+.stepTitle {
+  font-family: "BespokeSans-Regular";
+  font-size: var(--heading4);
+  line-height: 29px;
+  margin-bottom: 12px;
+}
+.stepText {
+  font-family: "Erode Regular";
+  font-size: var(--normal-text);
+  line-height: 30px;
+  color: var(--st-muted);
+  margin: 0;
+}
+
+/* hover: highlight the whole step */
+.step:hover .stepNode {
+  background-color: var(--st-red);
+  border-color: var(--st-red);
+  color: var(--White-color);
+  box-shadow: 0 0 0 6px rgba(247, 23, 53, 0.12);
+}
+.step:hover .stepHead::after {
+  opacity: 1;
+}
+.step:hover .stepCard {
+  background-color: var(--White-color);
+  border-top-color: var(--st-red);
+  box-shadow: 0 16px 34px rgba(25, 30, 35, 0.08);
+  transform: translateY(-4px);
+}
+.step:hover .stepCard::before {
+  border-bottom-color: var(--st-red);
+}
+
+/* ---------- our work ---------- */
+.workLead {
+  font-family: "Bespoke-sans Light";
+  font-size: var(--heading3);
+  line-height: 32px;
+  margin-bottom: 12px;
+}
+.caseCardLink {
+  display: block;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+.caseCard {
+  background-color: var(--White-color);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.caseCardLink:hover .caseCard {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(25, 30, 35, 0.1);
+}
+.caseCardLink:hover .textLink {
+  color: var(--st-red);
+}
+.caseCardLink:hover .textLink svg {
+  transform: translateX(4px);
+}
+.caseImage {
+  position: relative;
+  height: 230px;
+  overflow: hidden;
+}
+.caseImage::after {
+  /* subtle tech grid texture */
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 36px 36px;
+  mask-image: linear-gradient(to top, transparent, #000 70%);
+  -webkit-mask-image: linear-gradient(to top, transparent, #000 70%);
+}
+.navy {
+  background: radial-gradient(circle at 75% 20%, #2f5f8a 0%, #13273d 45%, #0b1622 100%);
+}
+.maroon {
+  background: radial-gradient(circle at 70% 25%, #6e1a2b 0%, #3a0d17 45%, #1a070c 100%);
+}
+.teal {
+  background: radial-gradient(circle at 25% 30%, #2a6a78 0%, #133640 45%, #0a1a20 100%);
+}
+.indigo {
+  background: radial-gradient(circle at 70% 30%, #3b3f86 0%, #1c1f47 45%, #0d0f24 100%);
+}
+.caseBody {
+  padding: 30px 32px 32px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+.caseTags {
+  font-family: "BespokeSans-Regular";
+  font-size: 13px;
+  line-height: 20px;
+  letter-spacing: 0.75px;
+  text-transform: uppercase;
+  color: var(--st-red);
+  margin-bottom: 16px;
+}
+.tagSep {
+  margin: 0 8px;
+  color: var(--st-ink);
+}
+.caseStatRow {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin-bottom: 12px;
+}
+.caseStat {
+  font-family: "Erode Regular";
+  font-size: var(--heading1);
+  line-height: 1.2;
+}
+.caseStatNote {
+  font-family: "Erode Regular";
+  font-size: var(--normal-text1);
+  line-height: 20px;
+  color: var(--st-muted);
+}
+.caseTitle {
+  font-family: "BespokeSans-Regular";
+  font-size: var(--heading4);
+  line-height: 29px;
+  margin-bottom: 18px;
+  flex-grow: 1;
+}
+
+/* ---------- leadership ---------- */
+.avatarWrap {
+  width: 260px;
+  height: 260px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* Richa's frame — mirrors the geometry of priyanka.png (528px artwork):
+   photo circle r=161 and arcs r=193, both centred at 264,264 */
+.avatarFrame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.avatarArcs {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.avatarArcs path {
+  fill: none;
+  stroke: var(--st-ink);
+  stroke-width: 2;
+}
+.avatarArcs circle {
+  fill: var(--st-ink);
+}
+.avatarCircle {
+  position: absolute;
+  left: 19.5%;
+  top: 19.5%;
+  width: 61%;
+  height: 61%;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 1px solid #c9c9c9;
+  background-color: #f7f7f7;
+}
+.avatarPhoto {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* zoom slightly to crop the dark bands at the photo's left/right edges */
+  transform: scale(1.32);
+  transform-origin: 50% 38%;
+}
+.redI {
+  color: var(--st-red);
+}
+.personName {
+  font-family: "Erode Regular";
+  font-size: var(--heading2);
+  line-height: 36px;
+  margin: 0;
+}
+.linkedinBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  background-color: var(--st-ink);
+  color: var(--White-color);
+}
+.personRole {
+  font-family: "Bespoke-sans Light";
+  font-size: var(--heading4);
+  line-height: 29px;
+  color: var(--st-muted);
+  margin: 8px 0 22px;
+}
+.personBio {
+  font-family: "Erode Regular";
+  font-size: var(--normal-text);
+  line-height: 30px;
+  color: var(--st-muted);
+  margin-bottom: 18px;
+}
+
+/* ---------- CTA ---------- */
+.cta {
+  background: linear-gradient(180deg, #16314a 0%, #0f2437 100%);
+  padding: 110px 0;
+  color: var(--White-color);
+}
+.ctaHeading {
+  font-family: "Bespoke-sans Light";
+  font-size: var(--heading1);
+  line-height: 1.35;
+  margin: 0;
+}
+.ctaRule {
+  display: block;
+  width: 48px;
+  height: 2px;
+  background-color: var(--st-red);
+  margin: 22px auto 26px;
+}
+.ctaText {
+  font-family: "Erode Regular";
+  font-size: var(--heading4);
+  line-height: 32px;
+  color: #c3ced8;
+  max-width: 760px;
+  margin: 0 auto 36px;
+}
+
+/* ---------- responsive (same breakpoints as the other pages) ---------- */
+@media only screen and (min-width: 1200px) and (max-width: 1496px) {
+  .heroHeading {
+    font-size: 36px;
+  }
+}
+
+/* process timeline turns vertical: node + line on the left, card on the right */
+@media only screen and (max-width: 1199px) {
+  .steps {
+    grid-template-columns: 1fr;
+    gap: 0;
+    margin-top: 44px;
+  }
+  .step {
+    flex-direction: row;
+    align-items: stretch;
+    gap: 24px;
+    padding-bottom: 24px;
+  }
+  .step:last-child {
+    padding-bottom: 0;
+  }
+  .stepHead {
+    width: var(--node);
+    height: auto;
+    margin: 0;
+  }
+  .stepHead::after {
+    top: var(--node);
+    bottom: -24px;
+    left: calc(var(--node) / 2 - 1px);
+    right: auto;
+    width: 2px;
+    height: auto;
+    background: linear-gradient(to bottom, var(--st-red) 0%, var(--st-line) 45%);
+  }
+  .stepCard::before {
+    top: calc(var(--node) / 2 - 8px);
+    left: -11px;
+    border-top: 8px solid transparent;
+    border-bottom: 8px solid transparent;
+    border-left: none;
+    border-right: 8px solid var(--st-grey);
+  }
+  .step:hover .stepCard::before {
+    border-bottom-color: transparent;
+    border-right-color: var(--st-red);
+  }
+  .step:hover .stepCard {
+    transform: translateX(4px);
+  }
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+  .heroHeading {
+    font-size: 28px;
+  }
+}
+
+@media only screen and (max-width: 991px) {
+  .section {
+    padding: 72px 0;
+  }
+  .hero {
+    min-height: 0;
+    padding: 130px 0 72px;
+  }
+  .heroHeading {
+    font-size: 36px;
+  }
+  .heroImage {
+    width: 100%;
+    opacity: 0.35;
+  }
+  .heroImage::before {
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0.4), #ffffff);
+  }
+  .stripList {
+    justify-content: flex-start;
+  }
+  .card,
+  .darkCard {
+    padding: 26px 22px;
+  }
+  .btnPrimary,
+  .btnOutline {
+    font-size: 15px;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .section {
+    padding: 56px 0;
+  }
+  .heroHeading {
+    font-size: 28px;
+  }
+  .heading,
+  .ctaHeading,
+  .caseStat {
+    font-size: 28px;
+    line-height: 1.3;
+  }
+  .steps {
+    --node: 44px;
+  }
+  .step {
+    gap: 16px;
+  }
+  .stepNode {
+    font-size: 16px;
+    box-shadow: 0 0 0 4px var(--White-color);
+  }
+  .stepCard {
+    padding: 22px 20px 24px;
+  }
+  .caseImage {
+    height: 180px;
+  }
+  .avatarWrap {
+    width: 220px;
+    height: 220px;
+  }
+}
+
+@media only screen and (max-width: 500px) {
+  .heading,
+  .ctaHeading {
+    font-size: 24px;
+    line-height: 1.3;
+  }
+  /* equal-width, stacked hero buttons on phones */
+  .hero .btnPrimary,
+  .hero .btnOutline {
+    width: 100%;
+  }
+}

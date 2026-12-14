@@ -1,0 +1,446 @@
+.page {
+  background: #F7173505;
+  min-height: 100vh;
+  padding: 100px 20px 80px;
+  color: #111;
+}
+
+/* ── HEADER ── */
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #2BAB6F1A;
+  color: #2BAB6F;
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.badgeIcon {
+  font-size: 0.75rem;
+}
+
+.shieldIcon {
+  stroke-width: 2px;
+}
+
+.header h1 {
+  font-size: 3.2rem;
+  font-weight: 800;
+  margin: 14px 0 8px;
+  color: #0d0d0d;
+  letter-spacing: -0.02em;
+}
+
+.sub {
+  color: #555;
+  font-size: 1rem;
+  margin: 0 0 4px;
+}
+
+.date {
+  font-size: 0.85rem;
+  color: #111111B2;
+  margin: 0;
+}
+
+/* ── HIGHLIGHT BOX ── */
+.highlight {
+  max-width: 1300px;
+  margin: 0 auto 88px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 32px 36px;
+  border-radius: 16px;
+  border: 2px solid #2BAB6FB2;
+  background: #F1F9F5;
+}
+
+.lockIcon {
+  background: #2BAB6F1A;
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.shieldIconIcon{
+    stroke-width: 2px;
+    }
+
+.highlight h4 {
+  margin: 0 0 4px;
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #0d0d0d;
+}
+
+.highlight p {
+  margin: 0;
+  font-size: 1rem;
+  color: #555;
+}
+
+/* ── LAYOUT ── */
+.wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 48px;
+  align-items: flex-start;
+}
+
+/* ── SIDEBAR ── */
+.sidebar {
+  width: 230px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 100px;
+}
+
+.sidebar h4 {
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: #000000;
+  text-transform: uppercase;
+  margin: 0 0 16px;
+}
+
+.sidebar ol {
+  list-style: decimal;
+  padding-left: 20px;
+  margin: 0;
+}
+
+.sidebar ol li {
+  font-size: 0.95rem;
+  color: #111111;
+  margin-bottom: 12px;
+  line-height: 2;
+  cursor: pointer;
+}
+
+.sidebar ol li:hover {
+  color: #000000;
+  font-size: 1rem;
+}
+
+/* ── CONTENT ── */
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+/* ── SECTION ── */
+.section {
+  margin-bottom: 36px;
+  scroll-margin-top: 120px;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1.5px solid #d0d0d0;
+  cursor: pointer;
+  padding-bottom: 10px;
+  margin-bottom: 0;
+}
+
+.sectionHeader h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #111;
+  margin: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.sectionNum {
+  color: #111111;
+  font-weight: 400;
+}
+
+.sectionBody {
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.sectionBody.open {
+  max-height: 2000px;
+}
+
+.sectionBody.closed {
+  max-height: 0;
+}
+
+.sectionInner {
+  padding-top: 18px;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #111111;
+}
+
+.sectionInner p {
+  margin: 0 0 12px;
+}
+
+.sectionInner p:last-child {
+  margin-bottom: 0;
+}
+
+/* ── CARD ── */
+.card {
+  background: #FAFAFA;
+  border: 1.5px solid #111111;
+  border-radius: 12px;
+  padding: 18px 24px;
+  margin-bottom: 16px;
+}
+
+.card h5 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 10px;
+}
+
+.card p {
+  font-size: 1rem;
+  color: #555;
+  margin: 0;
+  line-height: 1.65;
+}
+
+/* ── COLORS ── */
+.blue {
+  color: #0D59F2;
+  font-weight: 500;
+}
+
+.green {
+  color: #16a34a;
+  font-weight: 500;
+}
+
+.link {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* ── DOT LIST ── */
+.dotList {
+  padding-left: 0;
+  list-style: none;
+  margin: 12px 0;
+}
+
+.dotList li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 8px;
+  font-size: 0.93rem;
+  color: #333;
+}
+
+.dotList li::before {
+  content: "●";
+  position: absolute;
+  left: 0;
+  color: #2563eb;
+  font-size: 0.55rem;
+  top: 5px;
+}
+
+/* ── TABLET (max-width: 1024px) ── */
+@media (max-width: 1024px) {
+  .page {
+    padding: 100px 28px 60px;
+  }
+
+  .header h1 {
+    font-size: 2.6rem;
+  }
+
+  .wrapper {
+    gap: 32px;
+  }
+
+  .sidebar {
+    width: 190px;
+  }
+
+  .highlight {
+    padding: 18px 22px;
+  }
+}
+
+/* ── SMALL TABLET (max-width: 768px) ── */
+@media (max-width: 768px) {
+  .page {
+    padding: 100px 28px 56px;
+  }
+
+  .header h1 {
+    font-size: 2rem;
+  }
+
+  .sub {
+    font-size: 0.92rem;
+  }
+
+  .date {
+    font-size: 0.8rem;
+  }
+
+  .highlight {
+    padding: 16px 18px;
+    gap: 12px;
+    border-radius: 12px;
+    margin-bottom: 32px;
+  }
+
+  .highlight h4 {
+    font-size: 0.97rem;
+  }
+
+  .wrapper {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .sidebar {
+    width: 100%;
+    position: static;
+    background: #fff;
+    border: 1.5px solid #e4e4e4;
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 28px;
+  }
+
+  .sidebar h4 {
+    margin-bottom: 12px;
+  }
+
+  .sidebar ol {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 24px;
+    padding-left: 20px;
+  }
+
+  .sidebar ol li {
+    margin-bottom: 0;
+    font-size: 0.88rem;
+  }
+
+  .sectionHeader h3 {
+    font-size: 1.1rem;
+  }
+
+  .card {
+    padding: 14px 16px;
+  }
+}
+
+/* ── MOBILE (max-width: 480px) ── */
+@media (max-width: 480px) {
+  .page {
+    padding: 100px 28px 48px;
+  }
+
+  .header {
+    margin-bottom: 28px;
+  }
+
+  .header h1 {
+    font-size: 1.7rem;
+    letter-spacing: -0.01em;
+  }
+
+  .badge {
+    font-size: 0.72rem;
+    padding: 4px 12px;
+  }
+
+  .sub {
+    font-size: 0.88rem;
+  }
+
+  .highlight {
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px 16px;
+    margin-bottom: 24px;
+  }
+
+  .lockIcon {
+    padding: 8px;
+    border-radius: 8px;
+  }
+
+  .highlight h4 {
+    font-size: 0.92rem;
+  }
+
+  .highlight p {
+    font-size: 1rem;
+  }
+
+  .sidebar ol {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar ol li {
+    font-size: 1rem;
+  }
+
+  .sectionHeader h3 {
+    font-size: 1.1rem;
+  }
+
+  .sectionInner {
+    font-size: 1rem;
+    padding-top: 14px;
+  }
+
+  .card {
+    padding: 12px 14px;
+    border-radius: 10px;
+  }
+
+  .card h5 {
+    font-size: 1rem;
+  }
+
+  .card p {
+    font-size: 1rem;
+  }
+
+  .dotList li {
+    font-size: 1rem;
+  }
+
+  .section {
+    margin-bottom: 28px;
+    scroll-margin-top: 120px;
+  }
+}

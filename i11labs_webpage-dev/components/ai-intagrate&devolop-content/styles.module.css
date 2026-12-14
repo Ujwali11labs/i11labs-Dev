@@ -1,0 +1,1015 @@
+.connect{
+  background-image: url('../../public/images/AI/cta.png') !important;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.banner_text{
+    color: var(--White-color);
+    font-size: 60px;
+    font-family: Bespoke-sans Light;
+    letter-spacing: 1.8px;
+}
+.vr {
+ color: var(--Black-color);
+    border-left: 4px solid var(--Red-color);
+    padding-left: 8px;
+    opacity: 1;
+}
+.heading{
+    font-family: "Bespoke-sans Light";
+    font-size: 36px;
+    line-height: 48px;
+}
+.para{
+    font-size: var(--heading2);
+    font-family: "Erode Regular";
+    line-height: 42px;
+}
+.para2{
+    font-size: var(--heading4);
+    font-family: "Erode Regular";
+    line-height: 25px;
+}
+.accbody{
+    font-family: "Erode Regular";
+    line-height: 32px;
+    font-size: var(--heading4);
+}
+.msg {
+    font-family: "Erode Semibold";
+    font-size: 21px;
+    color: #191E23;
+    font-weight: 600;
+}
+.accitem{
+    border-bottom: 1px solid #C7D5E6;
+    opacity: 1;
+}
+.accbutton:focus{
+    box-shadow: none;
+    background-color: var(--white-color);
+}
+.accbutton:not(.collapsed) {
+    background-color: var(--white-color);
+}
+.accbutton:after {
+  background-image: url('../../public/images/AI/right.svg') !important;
+  width: 48px !important;
+  height: 48px !important;
+  background-size: 48px auto !important;
+}
+
+.commonbtn{
+  font-size: 16px !important;
+  font-family: "BespokeSans-Medium";
+  color: #000000 !important;
+  opacity: var(--opacity);
+  text-align: Center;
+  line-height: 20px;
+  border: 1px solid #191E23;
+  border-radius: 0px;
+  width: 158px;
+  height: 38px;
+  background-color: transparent;
+  background: linear-gradient(to right, black 50%, transparent 50%);
+  background-size: 200% 100%;
+  background-position: right bottom;
+  transition: all .5s ease-out;
+}
+.commonbtn:hover{
+  background-position: left bottom;
+  color: var(--White-color) !important;
+}
+
+/* ── Before / After Section ── */
+.colLabel {
+  font-family: "BespokeSans-Medium";
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #191E23;
+}
+
+.beforeItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid #525252;
+  background-color: #ffffff;
+  padding: 9px 18px;
+}
+
+.beforeDot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #B0B8C1;
+  flex-shrink: 0;
+}
+
+.beforeText {
+  font-family: "Erode Regular";
+  font-size: 17px;
+  line-height: 28px;
+  color: #111111E5;
+  text-decoration: 1px line-through;
+  text-decoration-color: #111111E5;
+}
+
+.afterItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid #28A157;
+  background-color: white;
+  padding: 9px 18px;
+}
+
+.checkIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  background-color: #60BB8326;
+  color: #006836;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.afterText {
+  font-family: "Erode Regular";
+  font-size: 17px;
+  line-height: 28px;
+  color: #191E23;
+}
+
+/* Dashed arrow between columns */
+.dashedArrow {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  padding-top: 1px;
+  color: #DB2B33;
+}
+
+.dashedLine {
+  display: block;
+  width: 52px;
+  border-top: 2px dashed #DB2B33;
+}
+
+.arrowHead {
+  font-size: 28px;
+  line-height: 1;
+  color: #DB2B33;
+  margin-left: -4px;
+  font-weight: 300;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .beforeAfterWrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .arrowCol {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px 0;
+  }
+
+  .dashedArrow {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .dashedLine {
+    width: 0 !important;
+    height: 52px;
+    border-top: none;
+    border-left: 2px dashed #DB2B33;
+  }
+
+  .arrowHead {
+    display: inline-block;
+    transform: rotate(90deg);
+    margin: -8px 0 0 0;
+    line-height: 1;
+  }
+}
+/* ── The Shift Section ── */
+.shiftTagline {
+  font-family: "Erode Regular";
+  font-size: var(--heading4);
+  color: #191E23;
+  line-height: 30px;
+  text-align: right;
+}
+
+.shiftColLabel {
+  font-family: "Erode Regular";
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #191E23;
+}
+
+.shiftColHeading {
+  font-family: "Erode bold";
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 30px;
+  color: #191E23;
+}
+
+.shiftColSubtext {
+  font-family: "Erode Regular";
+  font-size: 14px;
+  color: #4f5054;
+  line-height: 24px;
+}
+
+.shiftItemText {
+  font-family: "Erode Regular";
+  font-size: 17px;
+  line-height: 28px;
+  color: #191E23;
+}
+
+.traditionalItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid #000000B2;
+  background-color: #ffffff;
+  padding: 10px 18px;
+}
+
+.traditionalDot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #111111E5;
+  flex-shrink: 0;
+}
+
+.aiItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid #28A157;
+  background-color: #28A15705;
+  padding: 10px 18px;
+}
+
+.aiCheckIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  background-color: #60BB8326;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+
+/* ── AI Capabilities Section ── */
+.beforeAfterWrapper {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.beforeCol,
+.afterCol {
+  flex: 1;
+}
+
+.arrowCol {
+  width: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+@media only screen and (max-width: 767px) {
+  .beforeAfterWrapper {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .arrowCol {
+    width: 100%;
+    padding: 12px 0;
+  }
+}
+
+
+.capCard {
+  background-color: #ffffff;
+  border: 1px solid #00000080;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.capLeft {
+  padding: 28px 34px;
+  height: 100%;
+}
+
+.capDivider {
+  width: 1px;
+  background-color: #D9E3EE;
+  align-self: stretch;
+  margin: 24px 0;
+}
+
+.capRight {
+  padding: 28px 55px;
+}
+
+.capLabel {
+  font-family: "Erode Regular";
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #11111180;
+  line-height: 16px;
+}
+
+.capTitle {
+  font-family: "Erode Semibold";
+  font-size: 17px;
+  font-weight: 700;
+  color: #191E23;
+  line-height: 26px;
+  letter-spacing: 0px;
+}
+
+.capTag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.capTagText {
+  font-family: "Erode Regular";
+  font-size: 14px;
+  color: #6B7280;
+  line-height: 22px;
+}
+
+.capQuote {
+  font-family: "Erode Regular";
+  font-weight: 700;
+  font-size: 16px;
+  color: #D91E2A;
+  line-height: 22px;
+  margin-bottom: 0;
+  padding-right: 10px;
+}
+
+.capIconWrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  background-color: #F5E6E7;
+  border-radius: 4px;
+}
+
+.capFeatTitle {
+  font-family: "Erode Semibold";
+  font-size: 17px;
+  font-weight: 500;
+  color: #191E23;
+  line-height: 26px;
+}
+
+.capFeatDesc {
+  font-family: "Erode Regular";
+  font-size: 15px;
+  color: #5A5A5A;
+  line-height: 22px;
+  /* letter-spacing: 0px; */
+  padding-right: 24px;
+  margin-bottom: 0;
+}
+
+
+/* ── Operational Chaos → Autonomous Execution Section ── */
+.timelineWrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.timelineItem {
+  display: flex;
+  gap: 20px;
+  position: relative;
+}
+
+.timelineLeft {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  width: 16px;
+}
+
+.timelineDot {
+  display: block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #191E23;
+  flex-shrink: 0;
+  margin-top: 3px;
+  z-index: 1;
+}
+
+.timelineLine {
+  display: block;
+  width: 1px;
+  flex: 1;
+  background-color: #C1D1E0;
+  margin-top: 6px;
+  margin-bottom: 0;
+  min-height: 40px;
+}
+
+.timelineContent {
+  padding-bottom: 32px;
+  flex: 1;
+}
+
+.stepLabel {
+  font-family: "Erode bold";
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #111111B2;
+  margin-bottom: 4px;
+  line-height: 12px;
+}
+
+.stepTitle {
+  font-family: "Erode Regular";
+  font-size: 18px;
+  font-weight: bold;
+  color: #111111;
+  margin-bottom: 6px;
+  line-height: 26px;
+}
+
+.stepTitleRed {
+  color: #F71735 !important;
+}
+
+.stepDesc {
+  font-family: "Erode Regular";
+  font-weight: 500;
+  font-size: 14px;
+  color: #111111;
+  line-height: 18px;
+  margin-bottom: 0;
+}
+
+/* Outcomes panel */
+.outcomesLabel {
+  font-family: "Erode bold";
+  font-size: 15px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #191E23;
+}
+
+.outcomeRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid #000000;
+  padding: 14px 18px;
+  background-color: #ffffff;
+}
+
+.outcomeSquare {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  background-color: #10B981;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.outcomeText {
+  font-family: "Erode Regular";
+  font-size: 15px;
+  color: #111111;
+  line-height: 20px;
+  flex: 1;
+}
+
+.outcomeValue {
+  font-family: "Erode Regular";
+  font-size: 14px;
+  font-weight: 700;
+  color: #10B981;
+  white-space: nowrap;
+}
+
+/* Responsive */
+@media only screen and (max-width: 767px) {
+  .timelineContent {
+    padding-bottom: 24px;
+  }
+  .stepTitle {
+    font-size: 16px;
+  }
+  .stepDesc {
+    font-size: 14px;
+  }
+  .outcomeText {
+    font-size: 14px;
+  }
+  .outcomeValue {
+    font-size: 13px;
+  }
+}
+
+
+/* ── One Intelligent Layer Section ── */
+.intelligentSubtext {
+  font-family: "Erode Regular";
+  font-size: var(--heading4);
+  color: #6B7280;
+  line-height: 28px;
+}
+
+.intelligentCard {
+  background-color: #ffffff;
+  border: 1px solid #0000004D;
+  padding: 2rem;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.intelligentPanel {
+  padding: 36px 28px;
+  height: 100%;
+}
+
+.intelligentPanelLabel {
+  font-family: sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #696969;
+  line-height: 16px;
+}
+
+/* Connected systems rows */
+.connectedRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #E5EAF0;
+  background-color: #FAFAF7;
+  padding: 10px 16px;
+}
+
+.connectedText {
+  font-family: "Erode Regular";
+  font-size: 15px;
+  color: #121212;
+  line-height: 24px;
+}
+
+.connectedDot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #10B981;
+  flex-shrink: 0;
+}
+
+/* Output rows */
+.outputRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #E5EAF0;
+  background-color: #FAFAF7;
+  padding: 10px 16px;
+  cursor: default;
+}
+
+.outputText {
+  font-family: "Erode Regular";
+  font-size: 15px;
+  color: #121212;
+  line-height: 24px;
+}
+
+.outputArrow {
+  font-size: 16px;
+  color: #6B7280;
+  line-height: 1;
+}
+
+/* ───────── Core Circle Layout ───────── */
+
+.coreWrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* OUTER */
+.outerCircle {
+  width: 280px;
+  height: 280px;
+
+  border: 1px solid #0000004D;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #FAFAF7;
+    box-shadow:
+    0px 9.41px 28.23px -14.11px #0000000F,
+    0px 1.18px 2.35px 0px #0000000A;
+    
+}
+
+/* MIDDLE */
+.middleCircle {
+  width: 230px;
+  height: 230px;
+
+  border: 1px solid #E5E4E3;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #FAFAF7;
+  /* box-shadow:
+    0px 9.41px 28.23px -14.11px #0000000F,
+    0px 1.18px 2.35px 0px #0000000A; */
+}
+
+/* INNER */
+.innerCircle {
+  width: 180px;
+  height: 225px;
+
+  border: 1px solid #E5E4E3;
+  border-radius: 47%;
+
+  background: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* CONTENT */
+.coreContent {
+  text-align: center;
+  width: 230px;
+}
+
+.coreLabel {
+  font-family: sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 3px;
+
+  color: #6B6B6B;
+
+  margin-bottom: 12px;
+}
+
+.coreTitle {
+  font-family: sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.12;
+
+  color: #111111;
+
+  margin-bottom: 12px;
+}
+
+.coreLearning {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.coreLearningDot {
+  width: 8px;
+  height: 8px;
+
+  border-radius: 50%;
+
+  background: #DF343B;
+
+  flex-shrink: 0;
+}
+
+.coreLearningText {
+  font-family: sans-serif;
+  font-size: 13px;
+  color: #717171;
+}
+
+/* MOBILE */
+@media only screen and (max-width: 767px) {
+
+  .outerCircle {
+    width: 250px;
+    height: 250px;
+  }
+
+  .middleCircle {
+    width: 205px;
+    height: 205px;
+  }
+
+  .innerCircle {
+    width: 170px;
+    height: 200px;
+  }
+
+  .coreContent {
+    width: 170px;
+  }
+
+  .coreLabel {
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+  }
+
+  .coreTitle {
+    font-size: 18px;
+    line-height: 24px;
+    margin-bottom: 10px;
+  }
+
+  .coreLearningText {
+    font-size: 12px;
+  }
+
+  .coreLearningDot {
+    width: 6px;
+    height: 6px;
+  }
+}
+
+/* Responsive */
+@media only screen and (max-width: 767px) {
+  .intelligentPanel {
+    padding: 24px 16px;
+    border-bottom: 1px solid #E5EAF0;
+  }
+  .intelligentPanelRight {
+    border-left: none;
+    border-top: 1px solid #E5EAF0;
+  }
+  .coreWrapper {
+    max-width: 240px;
+    margin: 0 auto;
+  }
+  .coreTitle {
+    font-size: 15px;
+    line-height: 22px;
+  }
+  .intelligentSubtext {
+    font-size: 16px;
+  }
+}
+
+/* ── Measurable Operational Impact ── */
+.impactCard {
+  background-color: #F7F7F5;
+  border: 1px solid #E5E4E3;
+  padding: 24px 22px 22px;
+  height: 100%;
+}
+
+.impactLabel {
+  font-family: "Erode Regular";
+  font-size: 16px;
+  color: #696969;
+  line-height: 20px;
+  margin-bottom: 8px;
+}
+
+.impactValue {
+  font-family: "Erode Semibold";
+  font-size: 18px;
+  font-weight: 700;
+  color: #121212;
+  line-height: 26px;
+  margin-bottom: 0;
+}
+
+@media only screen and (max-width: 767px) {
+  .impactValue {
+    font-size: 16px;
+  }
+}
+
+/* ── Philosophy Section ── */
+.philosophyWrapper {
+  position: relative;
+  width: 100%;
+  height: 380px;
+  background-image: url('/images/AI/philosophy.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  overflow: hidden;
+}
+
+.philosophyOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 65%;
+  padding: 3rem 6rem;
+}
+
+.philosophyHeading {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 38px;
+  margin-bottom: 14px;
+}
+
+.philosophyPara {
+  font-family: "Erode Regular";
+  font-size: 20px;
+  color: #ffffffCC;
+  line-height: 24px;
+  margin-bottom: 0;
+}
+
+/* Tagline row below image */
+.philosophyTaglineRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.philosophyArrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: #F71735;
+  flex-shrink: 0;
+}
+
+.philosophyTagline {
+  font-family: "Erode Regular";
+  font-size: 18px;
+  color: #191E23;
+  line-height: 26px;
+}
+
+@media only screen and (max-width: 991px) {
+  .philosophyWrapper {
+    height: 340px;
+  }
+  .philosophyOverlay {
+    width: 70%;
+    padding: 20px 24px;
+  }
+  .philosophyHeading {
+    font-size: 22px;
+    line-height: 30px;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .philosophyWrapper {
+    height: 280px;
+    background-position: right center;
+  }
+  .philosophyOverlay {
+    width: 100%;
+    padding: 16px 18px;
+    background: linear-gradient(to top, rgba(0,0,0,0.65) 0%, transparent 100%);
+  }
+  .philosophyHeading {
+    font-size: 18px;
+    line-height: 26px;
+    margin-bottom: 8px;
+  }
+  .philosophyPara {
+    font-size: 13px;
+    line-height: 20px;
+  }
+  .philosophyTagline {
+    font-size: 13px;
+    line-height: 22px;
+  }
+  .philosophyArrow::before {
+    width: 20px;
+  }
+}
+
+/* ── Responsive ── */
+@media only screen and (max-width: 991px) {
+  .commonbtn {
+      font-size: 15px !important;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .banner_text{
+    font-size: 28px;
+    font-family: "Bespoke-sans Light";
+  }
+  .heading{
+    font-family: "Erode Regular";
+    font-size: 26px;
+    line-height: 28px;
+  }
+  .para{
+    font-size: 24px;
+    font-family: "Erode Regular";
+    line-height: 36px;
+  }
+  .para2{
+    font-size: 16px;
+    font-family: "Erode Regular";
+    line-height: 30px;
+  }
+  .msg {
+    font-size: 18px;
+  }
+  .beforeText,
+  .afterText {
+    font-size: 15px;
+    line-height: 24px;
+  }
+  .shiftTagline {
+    text-align: left;
+    font-size: 16px;
+  }
+  .shiftColHeading {
+    font-size: 18px;
+    line-height: 26px;
+  }
+  .shiftItemText {
+    font-size: 15px;
+    line-height: 24px;
+  }
+  .capLeft {
+    padding: 20px 16px;
+    border-bottom: 1px solid #D9E3EE;
+  }
+  .capRight {
+    padding: 20px 16px;
+  }
+  .capDivider {
+    display: none;
+  }
+  .capFeatTitle {
+    font-size: 15px;
+  }
+}
+
+
